@@ -1,0 +1,360 @@
+
+/* First section css code  */
+
+body{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+.parent{
+    margin-top: 50px;
+
+}
+.Container{
+    width: 85%;
+    margin: auto;
+}
+.content{
+    width: 50%;
+    float: left;
+}
+.content h1,p{
+        margin-top: 30px;
+}
+.logo{
+    width: 50%;
+    float: left;
+  }
+  .logo img{
+    width: 50%;
+    padding-left: 10% ;
+    border-radius: 20px ;
+}
+.clear{
+    clear: both ;
+}
+.button{
+    margin-top: 30px;
+
+}
+.bt1{
+    width: 20% ;
+    padding: 10px 10px 10px 10px;
+    background-color: black;
+    color: white;
+    border: 1 ;
+    border-radius: 10px;
+}
+.bt2{
+    width: 15% ;
+    padding: 10px 10px 10px 10px;
+    background-color: white;
+    color: black;
+    border: 1;
+    border-color: rgb(167, 163, 163);
+    border-radius: 10px;
+
+}
+/*/ First section css code  */
+
+
+/* second section css code  */
+.parent2{
+
+    margin-top: 50px;
+    }
+.content2{
+    text-align: center;
+  }    
+.Containershapes{
+
+    text-align: center;
+    width: 100%;
+    margin: auto;
+    
+    
+}
+.Containershape1{
+
+    margin-left: 100px;
+}
+.box1{
+    width: 33.333%;
+    float: left;
+    
+    }
+
+
+.shape1{
+    width: 120px;
+    height: 120px;
+    background-color: blue;
+    border-radius: 25px ;
+    margin-left: 210px;
+}
+.shape2{
+    width: 120px;
+    height: 120px;
+    background-color: green;
+    border-radius: 15px ;
+    margin-left: 210px;
+}
+.shape3{
+    width: 120px;
+    height: 120px;
+    background-color: blueviolet;
+    border-radius: 15px ;
+    margin-left: 210px;
+}
+.shapeinner{
+    width: 60px;
+    height: 60px;
+    background-color: azure;
+    border-radius: 10px ;
+    margin-inline:auto ;
+    margin-top: 5px;
+}
+.shapecircle{
+    width: 60px;
+    height: 60px;
+    background-color:azure ;
+    border-radius: 60px;
+    margin-inline:auto ;
+    margin-top: 5px;
+}
+.p1{
+    color: blue;
+}
+.p2{
+    color: green;
+}
+.p3{
+    color: blueviolet;
+}
+.bg-blue{
+    background-color: rgb(124, 200, 245);
+}
+.bg-green{
+    background-color: rgb(137, 235, 181);
+}
+.bg-violet{
+    background-color: rgb(255, 199, 255);
+}
+.border-radius{
+    border-radius: 20px;
+}
+
+
+.threesection{
+    margin-top: 50px;
+}
+
+.photo{
+    width: 50%;
+    float: left;
+}
+.photo img{
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+.content3{
+    width: 40%;
+    float: left;
+    margin-left: 70px;
+}
+.border {
+    border-left: 4px solid black;
+    padding-left: 15px; 
+}
+
+
+/* /second section css code  */
+
+/* Third section css code  */
+.parent3{
+    margin-top: 100px;
+}
+.div2{
+    margin-top: 50px;
+}
+.content4{
+    text-align: center;
+}
+
+.Containerphotos{
+    width: 33.333%;
+    float: left;
+}
+.photo1{
+    width: 20%;
+    float: left;
+
+}
+.photo11{
+ width: 80%;
+ border-radius: 100%;
+ padding: 20px;
+}
+.personaldata{
+    width:30% ;
+    height: 5% ;
+    float: left;
+    margin-left: 30px ;
+}
+.p22{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.bg-blueo{
+    background-color: rgb(213, 240, 255);
+}
+.bg-greeno{
+    background-color: rgb(199, 243, 219);
+}
+.bg-violeto{
+    background-color: rgb(243, 221, 243);
+}
+
+.numbers{
+    margin-top: 50px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 10px;
+
+}
+.num{
+    width: 25%;
+    float: left;
+    text-align: center;
+}
+
+/* / Third section css code  */
+/* Fourth section css code  */
+
+.parent4{
+    margin-top: 100px;
+}
+.title{
+    text-align: center;
+}
+
+.form-container{
+    width: 50%;
+    margin: 50px auto;
+    background: #f3f3f3;
+    padding: 30px;
+    border-radius: 15px;
+}
+.input-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+.row{
+    float: left;
+    width: 40%;
+}
+.margin-left{
+    margin-left: 10%;
+} 
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: large;
+    font-weight: bold;
+
+}
+input, textarea,select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+textarea {
+    height: 70px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+.note {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+    color: gray;
+}
+/* /Fourth section css code */
+
+/* fifth section css code */
+.footer-info{
+    float: left;
+    width: 50%;
+}
+.quick-links{
+float: left;
+width: 20%;
+}
+.contact-info{
+float: left;
+width: 20%;
+}
+a{
+    text-decoration:none ;
+    color: white;
+}
+.quick-links ul li{
+
+    margin-bottom: 10px;
+    list-style: none;
+
+
+}
+.ancor{
+    margin-left: 20px;
+}
+.footer{
+    background: #1f2f45;
+}
+.footer-bottom {
+  border-top: 1px solid white;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 13px;
+}
+/* .footer-info p,h2,h3,p{
+    color: white;
+} */
+.copy{
+    margin-left: 0;
+    display: inline;
+    margin-top: 10px;
+}
+.links{
+    margin-right: 0;
+    float:right ;
+    margin-bottom: 10px;
+
+}
+
+.footer-bottom .links a {
+  margin-left: 15px;
+}
+.h1p{
+    color: white;
+}
+/* /fifth section css code */
+
+
+
+
+
+
+
+
